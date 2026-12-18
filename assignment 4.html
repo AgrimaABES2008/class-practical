@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+        ,<title>HOTEL ROOM BOOKING FORM</title>
+    </head>
+    <body>
+        <h1 align="center">HOTEL BOOKING FORM</h1>
+
+        <hr></hr>
+        <form action="submit.html"method="POST">
+            <label for="FULL NAME">FULL NAME:</label>
+            <input type="text" name="FULL NAME" id="full name" required>
+            <br></br>
+            <label for="EMAIL">EMAIL:</label>
+            <input type="email" name="EMAIL" id="EMAIL" required>
+            <label for="phone">Phone</label>
+            <input type="phone" name="phone" id="phone">
+            <br></br>
+            <label for="Check-in date"> Check-in date:</label>
+            <input type="date" name="Check-in date" id="Check-in date" required>
+            <br></br>
+             <label for="Check-out date"> Check-out date:</label>
+            <input type="date" name="Check-out date" id="Check-out date" required>
+            <br></br>
+            <label for="Room Type">Room Type:</label>
+            <select name="Room Type" id="Room Type" required>
+                <option value ="single">single</option>
+                <option value ="double">double</option>
+                <option value ="deluxe">deluxe</option>
+                <option value ="suite">suite</option>
+            </select>
+            <br></br>
+            <label for="Number of guests">number of guests:</label>
+            <input type="number" name="Number of guests" id="Number of guests" min="1" max="6"
+            <br></br>
+            <label for="special requests">special requests:</label>
+            <textarea name="special requests" id="special requests" rows="4" cols="50"></textarea>
+            <br></br>
+            <button type="reset">reset</button>
+            <input type="submit" value="submit">
+        </form>
+        <br></br>
+        <footer align="center">
+            <p>&copy; 2026 HOTEL BOOKING. All Rights Reserved.</p>
+        </footer>
+    </body>
+</html>
